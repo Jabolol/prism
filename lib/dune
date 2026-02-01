@@ -1,0 +1,3 @@
+(library
+ (name prism)
+ (libraries lwt.unix tls-lwt unix ca-certs-nss))

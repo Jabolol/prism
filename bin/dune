@@ -1,0 +1,4 @@
+(executable
+ (public_name prism)
+ (name main)
+ (libraries prism unix cmdliner))
